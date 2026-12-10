@@ -5,9 +5,18 @@
 <p align="center"><b>A calm, macOS-inspired Liquid Glass new tab page for Brave, Chrome, and Chromium browsers.</b></p>
 
 <p align="center">
+  <a href="https://github.com/jamesgod1461/Mac-OS-Liquid-Glass-Docker/releases/latest"><img src="https://img.shields.io/github/v/release/jamesgod1461/Mac-OS-Liquid-Glass-Docker?label=release&color=7a86ff" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white" alt="Chrome Manifest V3">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
 </p>
+
+## Previews
+
+### Chill Mode (Dusk + Liquid Glass Dock)
+<p align="center"><img src="assets/preview-chill.jpg" width="860" alt="Mac OS Liquid Glass by James God - Chill mode with dusk landscape, depth clock, and liquid glass dock"></p>
+
+### Work Mode (Mountains + Depth Clock + Liquid Glass)
+<p align="center"><img src="assets/preview-work.jpg" width="860" alt="Mac OS Liquid Glass by James God - Work mode with mountain depth clock and liquid glass dock"></p>
 
 ## Features
 
@@ -19,7 +28,7 @@
 
 ## Install (Load Unpacked)
 
-1. Download or clone this repository into a permanent folder.
+1. Download the latest archive from [Releases](https://github.com/jamesgod1461/Mac-OS-Liquid-Glass-Docker/releases/latest) (or clone this repository) and extract it to a permanent folder.
 2. Open `brave://extensions` (or `chrome://extensions` / `edge://extensions`).
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the folder containing `manifest.json`.
