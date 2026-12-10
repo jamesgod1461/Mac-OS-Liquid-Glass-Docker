@@ -18,6 +18,10 @@
 ### Work Mode (Mountains + Depth Clock + Liquid Glass)
 <p align="center"><img src="assets/preview-work.jpg" width="860" alt="Mac OS Liquid Glass by James God - Work mode with mountain depth clock and liquid glass dock"></p>
 
+## Architecture
+
+<p align="center"><img src="assets/architecture.png" width="760" alt="Application module and data-flow diagram"></p>
+
 ## Features
 
 - **Liquid Glass Shader:** Real-time SVG `feTurbulence` + `feDisplacementMap` backdrop refraction (`#displacementFilter`) with dual specular edge highlights and cursor-tracking light sheen across the dock, search pill, mode switcher, and floating widgets.
